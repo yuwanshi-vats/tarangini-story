@@ -1,1 +1,0 @@
-# tarangini-story
