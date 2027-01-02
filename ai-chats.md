@@ -3,7 +3,7 @@
 **Created:** 12/31/2026 11:50:52  
 **Updated:** 1/2/2027 13:27:11  
 **Exported:** 1/2/2027 17:38:02  
-**Link:** [[https://claude.ai/chat/d0cfddc1-d289-3adc-8f1b-36400e49e707](https://claude.ai/chat/d0cfddc1-d289-3adc-8f1b-36400e49e707)  ](https://claude.ai/share/d957444e-277a-4452-9607-ab9cba69d0de)
+**Link:** (https://claude.ai/share/d957444e-277a-4452-9607-ab9cba69d0de)
 
 ## User:
 
